@@ -256,29 +256,6 @@ class JobDashboardScreen extends StatelessWidget {
                                     ],
                                   ),
                                 ),
-
-                                Obx(
-                                  () => IconButton(
-                                    onPressed: () {
-                                      controller.toggleBookmark(job.url);
-                                    },
-
-                                    icon: Icon(
-                                      controller.bookmarkedJobs.contains(
-                                            job.url,
-                                          )
-                                          ? Icons.favorite
-                                          : Icons.favorite_border,
-
-                                      color:
-                                          controller.bookmarkedJobs.contains(
-                                            job.url,
-                                          )
-                                          ? Colors.redAccent
-                                          : Colors.grey.shade400,
-                                    ),
-                                  ),
-                                ),
                               ],
                             ),
 

@@ -10,7 +10,6 @@ class JobController extends GetxController{
   RxList<JobModel> filteredjobs = <JobModel>[].obs;
 
   RxString error = ''.obs;
-  RxBool bookmarks = false.obs;
 
   @override
   void onInit(){
@@ -40,15 +39,5 @@ class JobController extends GetxController{
               .contains(value.toLowerCase());
 
     }).toList();
-  }
-
-  RxSet<String> bookmarkedJobs = <String>{}.obs;
-
-  void toggleBookmark(String url) {
-    if (bookmarkedJobs.contains(url)) {
-      bookmarkedJobs.remove(url);
-    } else {
-      bookmarkedJobs.add(url);
-    }
   }
 }
